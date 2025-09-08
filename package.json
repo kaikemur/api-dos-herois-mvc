@@ -1,0 +1,26 @@
+{
+  "name": "api-heroes-mvc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && node server.js"
+  },
+  "keywords": [
+    "senai",
+    "json",
+    "api",
+    "dos",
+    "herois",
+    "node"
+  ],
+  "author": "kaike",
+  "license": "(MIT)",
+  "description": "projeto de mvc api dos herois",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
